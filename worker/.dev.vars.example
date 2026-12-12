@@ -1,0 +1,4 @@
+# Copy to worker/.dev.vars (gitignored) and fill in. Never commit real values.
+BRAVE_API_KEY=
+ANTHROPIC_API_KEY=
+RUNS_PER_VARIANT=2

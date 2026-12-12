@@ -1,0 +1,20 @@
+# Local Postgres for development. The Worker itself runs with `wrangler dev` (it is not a
+# container: in production it runs on Cloudflare). Start with: docker compose up -d
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: predictor
+    ports:
+      - "5433:5432"   # 5433 on the host, so it does not clash with a Postgres you already run
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d predictor"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  pgdata:

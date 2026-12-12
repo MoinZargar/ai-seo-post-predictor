@@ -1,0 +1,52 @@
+name = "ai"                     # live URL: https://ai.seo-post-predictor.workers.dev
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true                 # Workers Logs: needed to check CPU-limit errors
+
+[assets]
+directory = "../web/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]   # without this, SPA fallback would answer /api/* with index.html
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "ec08c4ed5b2248148b70821932ddebe3"   # ai-seo-post-predictor-db (Aiven), caching must be OFF
+# Local dev: set CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE in worker/.env
+# (not .dev.vars: wrangler reads this variable from .env).
+
+[[queues.producers]]
+queue = "search-q"
+binding = "SEARCH_Q"
+
+[[queues.producers]]
+queue = "pages-q"
+binding = "PAGES_Q"
+
+[[queues.producers]]
+queue = "runs-q"
+binding = "RUNS_Q"
+
+[[queues.consumers]]
+queue = "search-q"
+max_batch_size = 1
+max_concurrency = 2
+max_retries = 3
+dead_letter_queue = "search-dlq"
+
+[[queues.consumers]]
+queue = "pages-q"
+max_batch_size = 1
+max_concurrency = 5
+max_retries = 3
+dead_letter_queue = "pages-dlq"
+
+[[queues.consumers]]
+queue = "runs-q"
+max_batch_size = 1
+max_concurrency = 3            # start at 3 (Haiku 500K input tok/min); raise to 5 after cache reads confirmed
+max_retries = 5
+dead_letter_queue = "runs-dlq"

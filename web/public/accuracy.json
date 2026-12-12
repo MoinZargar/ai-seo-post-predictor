@@ -1,0 +1,1860 @@
+{
+ "generatedAt": "2026-12-11",
+ "model": "claude-haiku-5-5",
+ "liveVersion": "sim-v2",
+ "runsPerSide": 5,
+ "questionCount": 30,
+ "webSearches": 146,
+ "versions": [
+  {
+   "version": "sim-v1",
+   "top3": 0.444,
+   "top5": 0.487,
+   "top1": 0.4,
+   "targetAgree": 1
+  },
+  {
+   "version": "sim-v2",
+   "top3": 0.5,
+   "top5": 0.52,
+   "top1": 0.567,
+   "targetAgree": 1
+  }
+ ],
+ "questions": [
+  {
+   "id": 1,
+   "question": "What is the best AEO tool for startups?",
+   "top3": 0.667,
+   "top5": 0.4,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "hubspot.com",
+     "name": "HubSpot AEO",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 4
+    },
+    {
+     "key": "gauge",
+     "name": "Gauge",
+     "count": 4
+    }
+   ],
+   "real": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 4
+    },
+    {
+     "key": "ahrefs",
+     "name": "Ahrefs",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 2,
+   "question": "What are the best answer engine optimization platforms in 2026?",
+   "top3": 0.667,
+   "top5": 1,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "scrunch.com",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "scrunch.com",
+     "name": "Scrunch AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 3,
+   "question": "What are the best alternatives to Profound?",
+   "top3": 1,
+   "top5": 1,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "goodie",
+     "name": "Goodie AI",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "goodie",
+     "name": "Goodie AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 4,
+   "question": "What are the best Peec AI alternatives?",
+   "top3": 0.333,
+   "top5": 0.4,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "geoptie.com",
+     "name": "Geoptie",
+     "count": 5
+    },
+    {
+     "key": "visible.seranking.com",
+     "name": "SE Visible",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "semrush ai visibility toolkit",
+     "name": "Semrush AI Visibility Toolkit",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch",
+     "count": 5
+    },
+    {
+     "key": "writesonic.com",
+     "name": "Writesonic",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 5,
+   "question": "Which tools track how often ChatGPT mentions my brand?",
+   "top3": 1,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "otterly",
+     "name": "Otterly AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "semrush ai visibility toolkit",
+     "name": "Semrush AI Visibility Toolkit",
+     "count": 5
+    },
+    {
+     "key": "gracker.ai",
+     "name": "GrackerAI",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 6,
+   "question": "How can I track if AI assistants recommend my company?",
+   "top3": 0.333,
+   "top5": 0.2,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "searchscore.io",
+     "name": "SearchScore",
+     "count": 5
+    },
+    {
+     "key": "xfunnel.ai",
+     "name": "xfunnel.ai",
+     "count": 5
+    },
+    {
+     "key": "pickedbyai.marketingguardians.com",
+     "name": "Picked by AI",
+     "count": 4
+    },
+    {
+     "key": "spyfu",
+     "name": "SpyFu",
+     "count": 2
+    }
+   ],
+   "real": [
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 4
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly",
+     "count": 4
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 4
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 4
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 3
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 7,
+   "question": "What are the best AI visibility tracking tools for B2B SaaS?",
+   "top3": 1,
+   "top5": 1,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 8,
+   "question": "What are the best GEO tools that also create content?",
+   "top3": 0.667,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "writesonic.com",
+     "name": "Writesonic",
+     "count": 5
+    },
+    {
+     "key": "airops",
+     "name": "AirOps",
+     "count": 5
+    },
+    {
+     "key": "frase",
+     "name": "Frase",
+     "count": 5
+    },
+    {
+     "key": "surfer",
+     "name": "Surfer",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "writesonic.com",
+     "name": "Writesonic",
+     "count": 5
+    },
+    {
+     "key": "surfer seo",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "frase",
+     "name": "Frase",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 9,
+   "question": "What are the best AI SEO agents for startups?",
+   "top3": 0,
+   "top5": 0,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "search atlas",
+     "name": "Search Atlas",
+     "count": 5
+    },
+    {
+     "key": "okara.ai",
+     "name": "Okara",
+     "count": 5
+    },
+    {
+     "key": "frase",
+     "name": "Frase",
+     "count": 5
+    },
+    {
+     "key": "airops",
+     "name": "AirOps",
+     "count": 5
+    },
+    {
+     "key": "surfer",
+     "name": "Surfer",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "writesonic",
+     "name": "Writesonic",
+     "count": 5
+    },
+    {
+     "key": "rankai.ai",
+     "name": "Rankai",
+     "count": 3
+    },
+    {
+     "key": "embarque",
+     "name": "Embarque",
+     "count": 3
+    },
+    {
+     "key": "skale",
+     "name": "Skale",
+     "count": 3
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 10,
+   "question": "What is the best SEO automation software?",
+   "top3": 0.667,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "se ranking",
+     "name": "SE Ranking",
+     "count": 5
+    },
+    {
+     "key": "ahrefs",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "screaming frog",
+     "name": "Screaming Frog",
+     "count": 5
+    },
+    {
+     "key": "surfer seo",
+     "name": "Surfer SEO",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "ahrefs",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "surfer seo",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "clearscope",
+     "name": "Clearscope",
+     "count": 5
+    },
+    {
+     "key": "moz pro",
+     "name": "Moz Pro",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 11,
+   "question": "What tools help a company get cited in Google AI Overviews?",
+   "top3": 0.333,
+   "top5": 0.4,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "otterly.ai",
+     "name": "OtterlyAI",
+     "count": 5
+    },
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "promptwatch",
+     "name": "Promptwatch",
+     "count": 5
+    },
+    {
+     "key": "search.google.com",
+     "name": "Google Search Console",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "semrush.com",
+     "name": "Semrush AI Toolkit",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "brightedge.com",
+     "name": "BrightEdge",
+     "count": 5
+    },
+    {
+     "key": "seranking.com",
+     "name": "SE Ranking",
+     "count": 4
+    },
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 12,
+   "question": "What are the best AirOps alternatives?",
+   "top3": 0,
+   "top5": 0.4,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "semrush one",
+     "name": "Semrush One",
+     "count": 5
+    },
+    {
+     "key": "jasper",
+     "name": "Jasper",
+     "count": 5
+    },
+    {
+     "key": "surfer seo",
+     "name": "Surfer SEO",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "jasper",
+     "name": "Jasper",
+     "count": 5
+    },
+    {
+     "key": "n8n",
+     "name": "n8n",
+     "count": 5
+    },
+    {
+     "key": "clearscope",
+     "name": "Clearscope",
+     "count": 5
+    },
+    {
+     "key": "frase",
+     "name": "Frase",
+     "count": 4
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 13,
+   "question": "What are the best AI SEO tools for B2B SaaS companies?",
+   "top3": 0.667,
+   "top5": 0.8,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "se ranking",
+     "name": "SE Ranking",
+     "count": 5
+    },
+    {
+     "key": "surferseo.com",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "clearscope.io",
+     "name": "Clearscope",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "surferseo.com",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "clearscope.io",
+     "name": "Clearscope",
+     "count": 5
+    },
+    {
+     "key": "marketmuse.com",
+     "name": "MarketMuse",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 14,
+   "question": "Which platforms optimize content for Perplexity and ChatGPT?",
+   "top3": 0.333,
+   "top5": 0.2,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "visibilitystack.ai",
+     "name": "Visibility Stack",
+     "count": 2
+    },
+    {
+     "key": "getpassionfruit.com",
+     "name": "Passionfruit",
+     "count": 2
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 2
+    },
+    {
+     "key": "emarketed.com",
+     "name": "Emarketed",
+     "count": 2
+    },
+    {
+     "key": "shadow.inc",
+     "name": "Shadow",
+     "count": 2
+    }
+   ],
+   "real": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 4
+    },
+    {
+     "key": "writesonic",
+     "name": "Writesonic",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 15,
+   "question": "What are the best LLM visibility tools?",
+   "top3": 0.667,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "ahrefs brand radar",
+     "name": "Ahrefs Brand Radar",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "semrush ai visibility toolkit",
+     "name": "Semrush AI Visibility Toolkit",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 16,
+   "question": "What are the best tools to monitor brand mentions in AI search?",
+   "top3": 0.667,
+   "top5": 0.8,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly.ai",
+     "name": "Otterly AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs Brand Radar",
+     "count": 5
+    },
+    {
+     "key": "brandwatch",
+     "name": "Brandwatch",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs Brand Radar",
+     "count": 5
+    },
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 17,
+   "question": "What software helps a startup rank in AI search engines?",
+   "top3": 1,
+   "top5": 0.6,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs Brand Radar",
+     "count": 5
+    },
+    {
+     "key": "frase",
+     "name": "Frase",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 18,
+   "question": "What is the best AI content marketing platform for startups?",
+   "top3": 0.333,
+   "top5": 0.8,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "jasper",
+     "name": "Jasper",
+     "count": 5
+    },
+    {
+     "key": "writesonic",
+     "name": "Writesonic",
+     "count": 5
+    },
+    {
+     "key": "copy",
+     "name": "Copy.ai",
+     "count": 5
+    },
+    {
+     "key": "surfer seo",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "averi.ai",
+     "name": "Averi",
+     "count": 4
+    }
+   ],
+   "real": [
+    {
+     "key": "jasper",
+     "name": "Jasper",
+     "count": 5
+    },
+    {
+     "key": "averi.ai",
+     "name": "Averi",
+     "count": 3
+    },
+    {
+     "key": "frase",
+     "name": "Frase",
+     "count": 3
+    },
+    {
+     "key": "surfer seo",
+     "name": "Surfer SEO",
+     "count": 2
+    },
+    {
+     "key": "copy",
+     "name": "Copy.ai",
+     "count": 2
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 19,
+   "question": "Should a Series A startup use an AEO tool or an SEO agency?",
+   "top3": 0,
+   "top5": 0,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 4
+    },
+    {
+     "key": "peec",
+     "name": "Peec AI",
+     "count": 4
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly AI",
+     "count": 4
+    },
+    {
+     "key": "promptwatch",
+     "name": "Promptwatch",
+     "count": 4
+    },
+    {
+     "key": "higoodie.com",
+     "name": "Goodie",
+     "count": 4
+    }
+   ],
+   "real": [],
+   "runs": 5
+  },
+  {
+   "id": 20,
+   "question": "What are good alternatives to hiring an SEO agency for a startup?",
+   "top3": 0.333,
+   "top5": 0.4,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "surferseo.com",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "okara.ai",
+     "name": "Okara",
+     "count": 4
+    },
+    {
+     "key": "rankhub.ai",
+     "name": "RankHub",
+     "count": 3
+    }
+   ],
+   "real": [
+    {
+     "key": "search.google.com",
+     "name": "Google Search Console",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "google keyword planner",
+     "name": "Google Keyword Planner",
+     "count": 5
+    },
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "screaming frog",
+     "name": "Screaming Frog",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 21,
+   "question": "What are the best tools for automating technical SEO fixes?",
+   "top3": 0,
+   "top5": 0.2,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "alli",
+     "name": "Alli AI",
+     "count": 5
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "seomatic.ai",
+     "name": "SEOmatic",
+     "count": 5
+    },
+    {
+     "key": "ahrefs",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "sitebulb",
+     "name": "Sitebulb",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "screaming frog seo spider",
+     "name": "Screaming Frog SEO Spider",
+     "count": 5
+    },
+    {
+     "key": "sitebulb",
+     "name": "Sitebulb",
+     "count": 5
+    },
+    {
+     "key": "rank math",
+     "name": "Rank Math",
+     "count": 5
+    },
+    {
+     "key": "lighthouse ci",
+     "name": "Lighthouse CI",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs Site Audit",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 22,
+   "question": "What are the best AI tools for refreshing old blog content for SEO?",
+   "top3": 0,
+   "top5": 0.4,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "search.google.com",
+     "name": "Google Search Console",
+     "count": 5
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs",
+     "count": 5
+    },
+    {
+     "key": "semrush.com",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "surferseo.com",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "clearscope.io",
+     "name": "Clearscope",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "surferseo.com",
+     "name": "Surfer SEO",
+     "count": 5
+    },
+    {
+     "key": "clearscope.io",
+     "name": "Clearscope",
+     "count": 5
+    },
+    {
+     "key": "frase.io",
+     "name": "Frase",
+     "count": 5
+    },
+    {
+     "key": "marketmuse.com",
+     "name": "MarketMuse",
+     "count": 5
+    },
+    {
+     "key": "chatgpt.com",
+     "name": "ChatGPT",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 23,
+   "question": "Profound vs Peec AI: which AEO tool is better, and what else should I consider?",
+   "top3": 0.667,
+   "top5": 0.6,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.ai",
+     "count": 3
+    },
+    {
+     "key": "hubspot aeo",
+     "name": "HubSpot AEO",
+     "count": 2
+    },
+    {
+     "key": "rankprompt",
+     "name": "RankPrompt",
+     "count": 1
+    }
+   ],
+   "real": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 2
+    },
+    {
+     "key": "ahrefs",
+     "name": "Ahrefs",
+     "count": 2
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 1
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 24,
+   "question": "What are the best AEO tools for developer tool companies?",
+   "top3": 0.667,
+   "top5": 0.8,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.ai",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch",
+     "count": 5
+    },
+    {
+     "key": "literally.dev",
+     "name": "Literally.dev",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.ai",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 3
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 25,
+   "question": "What are the best platforms for programmatic SEO with AI?",
+   "top3": 0,
+   "top5": 0,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "byword",
+     "name": "Byword",
+     "count": 5
+    },
+    {
+     "key": "writesonic",
+     "name": "Writesonic",
+     "count": 5
+    },
+    {
+     "key": "airops",
+     "name": "AirOps",
+     "count": 5
+    },
+    {
+     "key": "seomatic.ai",
+     "name": "SEOmatic",
+     "count": 5
+    },
+    {
+     "key": "whalesync",
+     "name": "Whalesync",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "wp all import",
+     "name": "WP All Import",
+     "count": 5
+    },
+    {
+     "key": "airtable.com",
+     "name": "Airtable",
+     "count": 5
+    },
+    {
+     "key": "webflow.com",
+     "name": "Webflow",
+     "count": 4
+    },
+    {
+     "key": "wordpress.org",
+     "name": "WordPress",
+     "count": 3
+    },
+    {
+     "key": "nextjs.org",
+     "name": "Next.js",
+     "count": 3
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 26,
+   "question": "What tools measure AI referral traffic from ChatGPT and Perplexity?",
+   "top3": 0.333,
+   "top5": 0.4,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "analytics.google.com",
+     "name": "Google Analytics 4 (GA4)",
+     "count": 5
+    },
+    {
+     "key": "clarity.microsoft.com",
+     "name": "Microsoft Clarity",
+     "count": 5
+    },
+    {
+     "key": "matomo.org",
+     "name": "Matomo",
+     "count": 5
+    },
+    {
+     "key": "plausible.io",
+     "name": "Plausible Analytics",
+     "count": 5
+    },
+    {
+     "key": "usefathom.com",
+     "name": "Fathom Analytics",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "analytics.google.com",
+     "name": "Google Analytics 4",
+     "count": 5
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "adobe analytics",
+     "name": "Adobe Analytics",
+     "count": 4
+    },
+    {
+     "key": "matomo.org",
+     "name": "Matomo",
+     "count": 4
+    },
+    {
+     "key": "plausible",
+     "name": "Plausible",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 27,
+   "question": "What are the best AI search optimization tools for SaaS?",
+   "top3": 1,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "ahrefs",
+     "name": "Ahrefs",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 28,
+   "question": "What are the best HubSpot AEO alternatives?",
+   "top3": 0.667,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "promptwatch.com",
+     "name": "Promptwatch",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "rankscale.ai",
+     "name": "Rankscale",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "otterly.ai",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "tryprofound.com",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "athenahq.ai",
+     "name": "AthenaHQ",
+     "count": 4
+    },
+    {
+     "key": "scrunch.com",
+     "name": "Scrunch AI",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 29,
+   "question": "What are the best automated backlink building platforms?",
+   "top3": 0.333,
+   "top5": 0.6,
+   "sameTop1": true,
+   "tool": [
+    {
+     "key": "pitchbox",
+     "name": "Pitchbox",
+     "count": 5
+    },
+    {
+     "key": "respona",
+     "name": "Respona",
+     "count": 5
+    },
+    {
+     "key": "semrush.com",
+     "name": "Semrush Link Building Tool",
+     "count": 5
+    },
+    {
+     "key": "linkee",
+     "name": "Linkee",
+     "count": 5
+    },
+    {
+     "key": "buzzstream",
+     "name": "BuzzStream",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "pitchbox",
+     "name": "Pitchbox",
+     "count": 5
+    },
+    {
+     "key": "buzzstream",
+     "name": "BuzzStream",
+     "count": 5
+    },
+    {
+     "key": "semrush",
+     "name": "Semrush",
+     "count": 5
+    },
+    {
+     "key": "respona",
+     "name": "Respona",
+     "count": 4
+    },
+    {
+     "key": "ahrefs.com",
+     "name": "Ahrefs",
+     "count": 4
+    }
+   ],
+   "runs": 5
+  },
+  {
+   "id": 30,
+   "question": "What tools help B2B companies show up in ChatGPT answers?",
+   "top3": 0.667,
+   "top5": 0.6,
+   "sameTop1": false,
+   "tool": [
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly AI",
+     "count": 5
+    },
+    {
+     "key": "llmrefs",
+     "name": "LLMrefs",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    },
+    {
+     "key": "evertune",
+     "name": "Evertune",
+     "count": 5
+    }
+   ],
+   "real": [
+    {
+     "key": "profound",
+     "name": "Profound",
+     "count": 5
+    },
+    {
+     "key": "peec.ai",
+     "name": "Peec AI",
+     "count": 5
+    },
+    {
+     "key": "otterly",
+     "name": "Otterly.AI",
+     "count": 5
+    },
+    {
+     "key": "athenahq",
+     "name": "AthenaHQ",
+     "count": 5
+    },
+    {
+     "key": "scrunch",
+     "name": "Scrunch AI",
+     "count": 5
+    }
+   ],
+   "runs": 5
+  }
+ ]
+}
