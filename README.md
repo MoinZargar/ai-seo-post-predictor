@@ -6,7 +6,7 @@ Live: https://ai.seo-post-predictor.workers.dev
 
 ## Why this exists
 
-More buyers now ask an AI assistant ("What are the best AI search visibility tools for B2B SaaS?")
+More buyers now ask an AI assistant like Claude , ChatGPT
 instead of searching Google. When Claude answers through its API with web search, it reads the
 top search results and names the companies it finds there. So a company that wants to be
 recommended needs pages that Claude reads and trusts.
